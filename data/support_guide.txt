@@ -1,0 +1,3 @@
+To reset your password, visit the login page.
+Click Forgot Password and enter your registered email.
+You will receive a password reset link.
